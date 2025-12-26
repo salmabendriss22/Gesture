@@ -1,0 +1,26 @@
+<annotation>
+	<folder>collection</folder>
+	<filename>Yes-14.jpg</filename>
+	<path>C:\Users\pc\Desktop\2th-y\S4\AI\project\ge\data\collection\Yes-14.jpg</path>
+	<source>
+		<database>Unknown</database>
+	</source>
+	<size>
+		<width>2082</width>
+		<height>1388</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>Yes</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>352</xmin>
+			<ymin>650</ymin>
+			<xmax>871</xmax>
+			<ymax>1136</ymax>
+		</bndbox>
+	</object>
+</annotation>

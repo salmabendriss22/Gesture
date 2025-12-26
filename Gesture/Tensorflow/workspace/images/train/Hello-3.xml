@@ -1,0 +1,26 @@
+<annotation>
+	<folder>Collectedimages</folder>
+	<filename>Hello-3.jpg</filename>
+	<path>/Users/test/Desktop/Gesture/Tensorflow/workspace/images/Collectedimages/Hello-3.jpg</path>
+	<source>
+		<database>Unknown</database>
+	</source>
+	<size>
+		<width>2082</width>
+		<height>1388</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>Hello</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>230</xmin>
+			<ymin>312</ymin>
+			<xmax>684</xmax>
+			<ymax>915</ymax>
+		</bndbox>
+	</object>
+</annotation>

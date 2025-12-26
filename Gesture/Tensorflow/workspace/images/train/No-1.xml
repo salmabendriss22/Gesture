@@ -1,0 +1,26 @@
+<annotation>
+	<folder>Collectedimages</folder>
+	<filename>No-1.jpg</filename>
+	<path>/Users/test/Desktop/Gesture/Tensorflow/workspace/images/Collectedimages/No-1.jpg</path>
+	<source>
+		<database>Unknown</database>
+	</source>
+	<size>
+		<width>2082</width>
+		<height>1388</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>No</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>1321</xmin>
+			<ymin>612</ymin>
+			<xmax>2015</xmax>
+			<ymax>1134</ymax>
+		</bndbox>
+	</object>
+</annotation>

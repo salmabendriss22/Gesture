@@ -1,0 +1,26 @@
+<annotation>
+	<folder>Collectedimages</folder>
+	<filename>ThankYou-4.jpg</filename>
+	<path>/Users/test/Desktop/Gesture/Tensorflow/workspace/images/Collectedimages/ThankYou-4.jpg</path>
+	<source>
+		<database>Unknown</database>
+	</source>
+	<size>
+		<width>2082</width>
+		<height>1388</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>ThankYou</name>
+		<pose>Unspecified</pose>
+		<truncated>1</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>599</xmin>
+			<ymin>817</ymin>
+			<xmax>1812</xmax>
+			<ymax>1388</ymax>
+		</bndbox>
+	</object>
+</annotation>
